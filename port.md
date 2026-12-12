@@ -47,3 +47,6 @@ Initial Release
 
 ### 26.3
 - `TradeSet::getTrades()` was renamed to `trades()`
+
+### 26.4
+- `TooltipDisplay::new` takes an extra argument

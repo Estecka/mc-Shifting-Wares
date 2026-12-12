@@ -24,7 +24,7 @@
 		"shifting-wares.mixins.json"
 	],
 	"depends": {
-		"minecraft": "~26.3",
+		"minecraft": "~26.4",
 		"fabricloader": ">=0.19.2",
 		"fabric-api": "*",
 		"java": ">=25"

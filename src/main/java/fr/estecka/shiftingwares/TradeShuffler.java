@@ -19,7 +19,7 @@ public class TradeShuffler
 	static {
 		ItemCost fake_air = new ItemCost(Items.EMERALD).withComponents( builder -> {
 			builder.expect(DataComponents.ITEM_NAME, Component.literal("Unobtainium"));
-			builder.expect(DataComponents.TOOLTIP_DISPLAY, new TooltipDisplay(true, ReferenceSortedSets.emptySet()));
+			builder.expect(DataComponents.TOOLTIP_DISPLAY, new TooltipDisplay(true, true, ReferenceSortedSets.emptySet()));
 			builder.expect(DataComponents.ITEM_MODEL, Identifier.withDefaultNamespace("air"));
 			return builder;
 		});
